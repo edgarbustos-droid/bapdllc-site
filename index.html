@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAPD LLC Store</title>
+<meta name="claude:search" content="Bilingual English and Spanish online store page for a company that sells everyday home, pet and personal care products through Amazon, both established brands and its own private label. Shoppers browse categories and sample products and click through to buy on Amazon; brands and suppliers find a wholesale partner section and a contact form. Illustrated hero with shipping boxes on a shelf, kraft and blue colours, clean sans-serif type.">
+<meta name="description" content="BAPD LLC — everyday pantry, office and beauty products, shipped fast through Amazon in the U.S., Canada and Mexico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday retail, friendly but trustworthy for shoppers and for brands
+   IDEA a well-stocked shelf of shipping boxes ready to go out, the way an FBA order leaves the warehouse
+   PICTURE a shelf of kraft boxes and products in the three categories, one box open, a delivery tag
+   COLOUR clean white ground, deep blue field, kraft-box tan as the warm accent, ink text
+   TYPE Manrope 800 display + Inter text
+   LAYOUT laptop: title and buttons left, shelf scene right in a blue band; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1420);--ink:light-dark(#121822,#eaeef5);--soft:light-dark(#4b5567,#a8b3c3);--blue:light-dark(#1f5fc7,#173a74);--blue2:light-dark(#3b7be0,#0f2650);--kraft:light-dark(#d6a865,#c99a58);--kraft2:light-dark(#b98a4a,#a87c40);--panel:light-dark(#f3f6fa,#131d2b);--line:light-dark(#dbe3ee,#25334a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:19px}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--kraft);outline-offset:2px}
+html[data-lang=en] [lang=es],html[data-lang=es] [lang=en]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Manrope,sans-serif;font-weight:800;font-size:20px}
+.logo small{display:block;font:500 12px Inter,sans-serif;color:var(--soft)}
+.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px Inter,sans-serif;border:0;background:none;color:var(--soft);padding:8px 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:760px){.links{display:none}.lang{margin-left:auto}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="BAPD LLC">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="var(--blue)"/><path d="M8 14l10-5 10 5v12l-10 5-10-5z" fill="var(--kraft)"/><path d="M18 19v12l10-5V14z" fill="var(--kraft2)"/><path d="M8 14l10 5 10-5" stroke="#fff" stroke-width="1.6" fill="none"/></svg>
+      <span>BAPD<small>Everyday goods, delivered</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#shop"><span lang="en">Shop</span><span lang="es">Tienda</span></a>
+      <a href="#products"><span lang="en">Products</span><span lang="es">Productos</span></a>
+      <a href="#brand"><span lang="en">Our brand</span><span lang="es">Nuestra marca</span></a>
+      <a href="#partners"><span lang="en">For brands</span><span lang="es">Para marcas</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-es" data-set="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--blue) 0%,var(--blue2) 100%);color:#fff;padding:clamp(36px,5vw,72px) max(5vw,16px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,60px);color:#fff}
+.hero p{font-size:18px;color:#e9f0ff;margin-top:18px;max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn.kraft{background:var(--kraft);color:#1c1406}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:none}
+.ships{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:#dbe6ff}
+.ships span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px}
+.shelf{width:100%;aspect-ratio:640/520;display:block;filter:drop-shadow(0 24px 40px rgba(8,24,60,.35))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.shelf{max-height:340px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span lang="en">Everyday essentials for your kitchen, desk and beauty routine.</span><span lang="es">Lo esencial para tu cocina, tu escritorio y tu rutina de belleza.</span></h1>
+      <p><span lang="en">Brands you know, stored and shipped by Amazon so your order arrives fast and returns are easy. Our own private-label line is on the way.</span><span lang="es">Marcas que conoces, almacenadas y enviadas por Amazon para que tu pedido llegue rápido y las devoluciones sean fáciles. Nuestra propia línea de marca viene en camino.</span></p>
+      <div class="cta">
+        <a class="btn kraft" id="store-hero" href="https://www.amazon.com" rel="noopener"><span lang="en">Shop on Amazon</span><span lang="es">Comprar en Amazon</span> →</a>
+        <a class="btn ghost" href="#products"><span lang="en">See products</span><span lang="es">Ver productos</span></a>
+      </div>
+      <div class="ships"><span>USA</span><span>Canada</span><span>México</span></div>
+    </div>
+    <svg class="shelf" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A cozy living room with a happy dog, a shelf of products and a delivery box">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf6ea"/><stop offset="1" stop-color="#f3e4cc"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9935a"/><stop offset="1" stop-color="#a8743f"/></linearGradient>
+        <linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#7fb6f2"/></linearGradient>
+        <linearGradient id="dog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b26a"/><stop offset="1" stop-color="#cf8f45"/></linearGradient>
+        <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6fd6"/><stop offset="1" stop-color="#1f53a8"/></linearGradient>
+        <linearGradient id="kb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2b979"/><stop offset="1" stop-color="#cf9d5c"/></linearGradient>
+        <clipPath id="room"><rect x="0" y="0" width="640" height="520" rx="28"/></clipPath>
+      </defs>
+      <g clip-path="url(#room)">
+        <rect width="640" height="520" fill="url(#wall)"/>
+        <!-- window -->
+        <rect x="380" y="46" width="200" height="170" rx="10" fill="#ffffff"/>
+        <rect x="392" y="58" width="176" height="146" rx="4" fill="url(#win)"/>
+        <circle cx="530" cy="96" r="20" fill="#fff6cf"/>
+        <path d="M392 170 C430 140 470 160 500 146 S560 150 568 144 V204 H392z" fill="#8fc27a"/>
+        <path d="M480 58v146M392 131h176" stroke="#ffffff" stroke-width="8"/>
+        <!-- shelf -->
+        <rect x="46" y="150" width="270" height="12" rx="3" fill="#8a5a33"/>
+        <rect x="46" y="162" width="270" height="6" fill="#000" opacity=".08"/>
+        <g transform="translate(66 92)"><rect y="6" width="36" height="52" rx="9" fill="#ffffff"/><rect x="10" width="16" height="12" rx="3" fill="#2e8b7a"/><rect x="6" y="26" width="24" height="18" rx="3" fill="#bfe6dc"/></g>
+        <g transform="translate(114 80)"><rect width="56" height="70" rx="6" fill="#ffffff"/><rect width="56" height="18" rx="6" fill="#1f5fc7"/><circle cx="28" cy="44" r="13" fill="#d6a865"/></g>
+        <g transform="translate(182 100)"><path d="M0 50 L6 6 h30 l6 44z" fill="#e0905f"/><path d="M14 6 c-6-18 6-30 10-30 s14 12 8 30z" fill="#6aa65a"/><path d="M22 6 c4-14 16-18 22-16 -2 8-10 16-22 16z" fill="#7fbf6b"/></g>
+        <g transform="translate(240 96)"><rect width="56" height="54" rx="4" fill="url(#kb)"/><path d="M0 14h56" stroke="#b98a4a" stroke-width="2"/><rect x="20" y="0" width="16" height="54" fill="#f3dcb0" opacity=".7"/></g>
+        <!-- floor -->
+        <rect x="0" y="380" width="640" height="140" fill="url(#floor)"/>
+        <ellipse cx="320" cy="470" rx="300" ry="34" fill="#e9d2a8" opacity=".55"/>
+        <!-- sofa -->
+        <g transform="translate(330 250)">
+          <rect x="0" y="40" width="280" height="96" rx="22" fill="url(#sofa)"/>
+          <rect x="18" y="0" width="244" height="70" rx="20" fill="#3b7be0"/>
+          <rect x="-8" y="50" width="40" height="90" rx="16" fill="#1f53a8"/><rect x="248" y="50" width="40" height="90" rx="16" fill="#1f53a8"/>
+          <rect x="40" y="18" width="62" height="44" rx="12" fill="#f3dcb0" transform="rotate(-8 71 40)"/>
+          <rect x="10" y="136" width="10" height="16" fill="#5a3c22"/><rect x="260" y="136" width="10" height="16" fill="#5a3c22"/>
+        </g>
+        <!-- plant -->
+        <g transform="translate(600 300)"><path d="M-22 100 L-16 52 h32 l6 48z" fill="#ffffff"/><path d="M0 52 C-30 20 -24 -20 -6 -34 C-2 -10 2 20 0 52z" fill="#5e9c4e"/><path d="M0 52 C24 24 34 -6 22 -26 C10 0 4 26 0 52z" fill="#7fbf6b"/></g>
+        <!-- delivery box -->
+        <g transform="translate(70 330)">
+          <ellipse cx="90" cy="150" rx="110" ry="14" fill="#000" opacity=".15"/>
+          <path d="M0 50 L90 10 L180 50 L90 90z" fill="#e8c48b"/>
+          <path d="M0 50 L90 90 L90 150 L0 112z" fill="#d6a865"/>
+          <path d="M90 90 L180 50 L180 112 L90 150z" fill="#b98a4a"/>
+          <path d="M0 50 L-30 20 L60 -16 L90 10z" fill="#f0d29d"/>
+          <path d="M180 50 L210 22 L120 -14 L90 10z" fill="#c79a5a"/>
+          <path d="M45 30 L135 70 L135 92" stroke="#f3dcb0" stroke-width="10" fill="none" opacity=".9"/>
+          <rect x="104" y="96" width="56" height="30" rx="4" fill="#ffffff" transform="skewY(-24) translate(0 60)"/>
+        </g>
+        <!-- dog -->
+        <g transform="translate(250 300)">
+          <ellipse cx="80" cy="182" rx="90" ry="14" fill="#000" opacity=".15"/>
+          <path d="M20 120 C20 70 60 56 96 62 C140 70 150 110 146 150 L146 178 H124 L120 150 H52 L48 178 H26 L24 150 C20 142 20 132 20 120z" fill="url(#dog)"/>
+          <path d="M146 120 C164 110 172 90 168 76" stroke="#cf8f45" stroke-width="12" stroke-linecap="round" fill="none"/>
+          <circle cx="60" cy="54" r="46" fill="#e8b26a"/>
+          <path d="M18 30 C4 50 8 86 24 92 C30 70 30 48 18 30z" fill="#a8692c"/>
+          <path d="M100 26 C116 44 116 80 102 88 C94 66 92 46 100 26z" fill="#a8692c"/>
+          <ellipse cx="60" cy="74" rx="24" ry="18" fill="#f7dcb2"/>
+          <ellipse cx="60" cy="64" rx="9" ry="6" fill="#2a1a10"/>
+          <circle cx="44" cy="46" r="5" fill="#2a1a10"/><circle cx="76" cy="46" r="5" fill="#2a1a10"/>
+          <circle cx="45.5" cy="44.5" r="1.6" fill="#fff"/><circle cx="77.5" cy="44.5" r="1.6" fill="#fff"/>
+          <path d="M52 80 q8 10 16 0" stroke="#2a1a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M56 84 q4 14 8 0z" fill="#e06a6a"/>
+          <rect x="28" y="96" width="64" height="10" rx="5" fill="#1f5fc7"/><circle cx="60" cy="110" r="7" fill="#d6a865"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.how{background:var(--bg);padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}
+.hsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hstep{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
+.hstep svg{width:64px;height:64px}
+.hstep b{display:block;font-family:Manrope,sans-serif;font-size:17px}
+.hstep span{color:var(--soft);font-size:15px}
+@media(max-width:820px){.hsteps{grid-template-columns:1fr}}
+</style>
+<section class="band how" aria-label="How it works">
+  <div class="wrap hsteps">
+    <div class="hstep"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#e7effc"/><path d="M16 22h6l5 20h18l4-14H25" stroke="#1f5fc7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="48" r="3.5" fill="#1f5fc7"/><circle cx="43" cy="48" r="3.5" fill="#1f5fc7"/></svg><div><b><span lang="en">Order on Amazon</span><span lang="es">Pide en Amazon</span></b><span><span lang="en">Secure checkout with the account you already use.</span><span lang="es">Pago seguro con la cuenta que ya usas.</span></span></div></div>
+    <div class="hstep"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#f8ecdc"/><path d="M12 24h26v18H12z" fill="#d6a865"/><path d="M38 30h8l6 7v5H38z" fill="#b98a4a"/><circle cx="20" cy="45" r="4.5" fill="#121822"/><circle cx="44" cy="45" r="4.5" fill="#121822"/></svg><div><b><span lang="en">Fast shipping</span><span lang="es">Envío rápido</span></b><span><span lang="en">Stored and shipped from Amazon warehouses.</span><span lang="es">Almacenado y enviado desde bodegas de Amazon.</span></span></div></div>
+    <div class="hstep"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#e3f2ee"/><path d="M20 34a13 13 0 1 0 4-10" stroke="#2e8b7a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M18 18v9h9" stroke="#2e8b7a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b><span lang="en">Easy returns</span><span lang="es">Devoluciones fáciles</span></b><span><span lang="en">Handled by Amazon if something isn't right.</span><span lang="es">Amazon las gestiona si algo no está bien.</span></span></div></div>
+  </div>
+</section>
+
+<style>
+.shop .wrap>p{color:var(--soft);font-size:17px;margin-top:12px;max-width:40em}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.cat{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.cat .pic{height:150px;display:grid;place-items:center}
+.cat .pic svg{height:110px;width:auto}
+.cat .txt{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cat p{color:var(--soft);font-size:15px}
+.cat a{margin-top:auto;font-weight:600;color:var(--blue);text-decoration:none;padding-top:8px}
+:root[data-theme=dark] .cat a{color:#8fb6f5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cat a{color:#8fb6f5}}
+@media(max-width:860px){.cats{grid-template-columns:1fr}}
+</style>
+<section class="band shop" id="shop">
+  <div class="wrap">
+    <h2><span lang="en">Shop by category.</span><span lang="es">Compra por categoría.</span></h2>
+    <p><span lang="en">Simple products that solve everyday needs, chosen for quality and fair prices.</span><span lang="es">Productos sencillos que resuelven necesidades de todos los días, elegidos por su calidad y buen precio.</span></p>
+    <div class="cats">
+      <article class="cat">
+        <div class="pic" style="background:#f8e6dc"><svg viewBox="0 0 120 110" aria-hidden="true"><rect x="34" y="30" width="52" height="74" rx="10" fill="#8a3b1e"/><rect x="30" y="14" width="60" height="20" rx="5" fill="#2a1a10"/><rect x="40" y="52" width="40" height="34" rx="4" fill="#f3dcb0"/><path d="M48 70h24M48 62h24" stroke="#8a3b1e" stroke-width="3"/><circle cx="96" cy="88" r="6" fill="#c0392b"/><circle cx="20" cy="94" r="5" fill="#d6a865"/></svg></div>
+        <div class="txt"><h3><span lang="en">Pantry</span><span lang="es">Despensa</span></h3><p><span lang="en">Seasonings and rubs for grilling and everyday cooking.</span><span lang="es">Sazonadores y rubs para asar y cocinar todos los días.</span></p><a href="#products" data-go="pantry"><span lang="en">See pantry →</span><span lang="es">Ver despensa →</span></a></div>
+      </article>
+      <article class="cat">
+        <div class="pic" style="background:#fdf6d6"><svg viewBox="0 0 120 110" aria-hidden="true"><rect x="30" y="14" width="66" height="88" rx="4" fill="#f7e27a"/><path d="M44 34h44M44 46h44M44 58h44M44 70h44M44 82h44" stroke="#9cb7d9" stroke-width="2"/><path d="M40 14v88" stroke="#e57373" stroke-width="2"/><g fill="none" stroke="#5a6372" stroke-width="3"><path d="M30 22 a5 4 0 1 1 0 6"/><path d="M30 32 a5 4 0 1 1 0 6"/><path d="M30 42 a5 4 0 1 1 0 6"/><path d="M30 52 a5 4 0 1 1 0 6"/><path d="M30 62 a5 4 0 1 1 0 6"/><path d="M30 72 a5 4 0 1 1 0 6"/><path d="M30 82 a5 4 0 1 1 0 6"/><path d="M30 92 a5 4 0 1 1 0 6"/></g></svg></div>
+        <div class="txt"><h3><span lang="en">Office &amp; school</span><span lang="es">Oficina y escuela</span></h3><p><span lang="en">Notebooks and paper goods from brands offices trust.</span><span lang="es">Cuadernos y papelería de marcas que usan las oficinas.</span></p><a href="#products" data-go="office"><span lang="en">See office →</span><span lang="es">Ver oficina →</span></a></div>
+      </article>
+      <article class="cat">
+        <div class="pic" style="background:#e3f2ee"><svg viewBox="0 0 120 110" aria-hidden="true"><rect x="22" y="30" width="34" height="74" rx="8" fill="#2e8b7a"/><rect x="30" y="16" width="18" height="16" rx="3" fill="#1d6b5d"/><rect x="66" y="50" width="34" height="54" rx="17" fill="#ffffff" stroke="#2e8b7a" stroke-width="4"/><rect x="74" y="40" width="18" height="12" rx="3" fill="#2e8b7a"/></svg></div>
+        <div class="txt"><h3><span lang="en">Beauty &amp; personal care</span><span lang="es">Belleza y cuidado personal</span></h3><p><span lang="en">Lip care and beauty accessories from K-beauty favorites.</span><span lang="es">Cuidado de labios y accesorios de belleza de marcas K-beauty.</span></p><a href="#products" data-go="care"><span lang="en">See beauty →</span><span lang="es">Ver belleza →</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.products{background:var(--panel)}
+.phead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.sample{font-size:14px;color:var(--soft)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.filters button{font:600 14px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:16px;margin-top:22px}
+.prod{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.prod .img{height:170px;border-radius:12px;display:grid;place-items:center;background-image:radial-gradient(circle at 30% 20%,rgba(255,255,255,.9),transparent 60%)!important}
+.prod .img svg{height:130px;width:auto;transition:transform .25s}
+.prod:hover .img svg{transform:translateY(-4px) scale(1.04)}
+.prod{transition:box-shadow .2s,transform .2s}
+.prod:hover{box-shadow:0 14px 30px rgba(15,35,80,.12);transform:translateY(-2px)}
+.prod .badge{align-self:flex-start;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--kraft);color:#1c1406}
+.prod .badge.b{background:var(--line);color:var(--ink)}
+.prod h3{font-size:16px;line-height:1.3}
+.prod .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.prod .asin{font-size:13px;color:var(--soft);white-space:nowrap}
+.prod a{font-weight:600;font-size:14px;color:var(--blue);text-decoration:none;white-space:nowrap}
+:root[data-theme=dark] .prod a{color:#8fb6f5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prod a{color:#8fb6f5}}
+</style>
+<section class="band products" id="products">
+  <div class="wrap">
+    <div class="phead">
+      <h2><span lang="en">Featured products.</span><span lang="es">Productos destacados.</span></h2>
+      <span class="sample"><span lang="en">Prices and availability are shown on Amazon.</span><span lang="es">El precio y la disponibilidad se ven en Amazon.</span></span>
+    </div>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true"><span lang="en">All</span><span lang="es">Todos</span></button>
+      <button type="button" data-f="pantry" aria-pressed="false"><span lang="en">Pantry</span><span lang="es">Despensa</span></button>
+      <button type="button" data-f="office" aria-pressed="false"><span lang="en">Office</span><span lang="es">Oficina</span></button>
+      <button type="button" data-f="care" aria-pressed="false"><span lang="en">Beauty</span><span lang="es">Belleza</span></button>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<style>
+.brand .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.brand p{color:var(--soft);font-size:17px;margin-top:14px;max-width:34em}
+.points{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.points li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.points li::before{content:"";width:22px;height:22px;border-radius:6px;background:var(--kraft);margin-top:2px}
+.pack{width:100%;aspect-ratio:4/3;display:block;background:var(--panel);border-radius:18px}
+@media(max-width:860px){.brand .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band brand" id="brand">
+  <div class="wrap">
+    <svg class="pack" viewBox="0 0 400 300" aria-hidden="true">
+      <ellipse cx="200" cy="262" rx="150" ry="12" fill="#000" opacity=".1"/>
+      <path d="M90 110 L200 60 L310 110 L200 160z" fill="#e2b979"/><path d="M90 110 L200 160 L200 262 L90 212z" fill="#d6a865"/><path d="M200 160 L310 110 L310 212 L200 262z" fill="#b98a4a"/>
+      <g transform="translate(110 150) skewY(26)"><rect width="70" height="44" rx="4" fill="#ffffff"/><rect x="8" y="8" width="30" height="8" rx="3" fill="#1f5fc7"/><rect x="8" y="22" width="50" height="6" rx="3" fill="#cbd5e3"/></g>
+      <path d="M145 85 L255 135 L255 152" stroke="#f3dcb0" stroke-width="10" fill="none"/>
+    </svg>
+    <div>
+      <h2><span lang="en">Our own private-label line is coming.</span><span lang="es">Nuestra propia línea de marca, muy pronto.</span></h2>
+      <p><span lang="en">Alongside the brands we carry, we are developing our own products: simple, useful items we will test, package and quality-check before they reach a shelf.</span><span lang="es">Además de las marcas que vendemos, estamos desarrollando productos propios: artículos sencillos y útiles que vamos a probar, empacar y revisar antes de ponerlos a la venta.</span></p>
+      <ul class="points">
+        <li><span><span lang="en">Quality checks on every production run</span><span lang="es">Revisión de calidad en cada lote</span></span></li>
+        <li><span><span lang="en">Fulfilled by Amazon: fast delivery and easy returns</span><span lang="es">Logística de Amazon: entrega rápida y devoluciones fáciles</span></span></li>
+        <li><span><span lang="en">Bilingual customer support in English and Spanish</span><span lang="es">Atención al cliente en español e inglés</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.partners{background:var(--blue);color:#fff}
+.partners h2{color:#fff;max-width:20em}
+.partners .lead{color:#e6eeff;font-size:17px;margin-top:14px;max-width:40em}
+.pcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:34px}
+.pcols div{border-top:2px solid rgba(255,255,255,.55);padding-top:18px}
+.pcols h3{color:#fff;margin-bottom:8px}
+.pcols p{color:#e6eeff;font-size:16px}
+.partners .btn{margin-top:30px;background:var(--kraft);color:#1c1406}
+@media(max-width:860px){.pcols{grid-template-columns:1fr}}
+</style>
+<section class="band partners" id="partners">
+  <div class="wrap">
+    <h2><span lang="en">For brands and distributors.</span><span lang="es">Para marcas y distribuidores.</span></h2>
+    <p class="lead"><span lang="en">BAPD LLC is a U.S. reseller buying wholesale from brand owners and authorized distributors. We protect your pricing and your listings on Amazon across North America.</span><span lang="es">BAPD LLC es un revendedor en EE.UU. que compra al mayoreo a dueños de marca y distribuidores autorizados. Cuidamos tus precios y tus publicaciones en Amazon en toda Norteamérica.</span></p>
+    <div class="pcols">
+      <div><h3><span lang="en">Authorized sourcing only</span><span lang="es">Solo compra autorizada</span></h3><p><span lang="en">We buy with invoices from brands or their authorized distributors. No gray-market or unverified inventory.</span><span lang="es">Compramos con factura de la marca o de su distribuidor autorizado. Nada de mercancía no verificada.</span></p></div>
+      <div><h3><span lang="en">Price and listing care</span><span lang="es">Cuidado de precio y publicación</span></h3><p><span lang="en">We respect MAP policies, keep listings accurate and report counterfeit sellers when we see them.</span><span lang="es">Respetamos tus políticas de precio mínimo (MAP), mantenemos las publicaciones correctas y reportamos vendedores falsos.</span></p></div>
+      <div><h3><span lang="en">U.S., Canada and Mexico</span><span lang="es">EE.UU., Canadá y México</span></h3><p><span lang="en">One partner to reach three marketplaces, with steady reorders and on-time payment.</span><span lang="es">Un solo socio para llegar a tres mercados, con recompras constantes y pago puntual.</span></p></div>
+    </div>
+    <a class="btn" href="#contact" data-topic="brand"><span lang="en">Become a supplier</span><span lang="es">Quiero ser proveedor</span></a>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.contact .lead{color:var(--soft);font-size:17px;margin-top:14px;max-width:30em}
+.cinfo{margin-top:24px;display:grid;gap:10px}
+.cinfo b{display:inline-block;min-width:6.5em;color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--kraft);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form .btn{background:var(--ink);color:var(--bg);justify-self:start}
+.ok{display:none;background:var(--kraft);color:#1c1406;padding:12px 14px;border-radius:10px;font-size:15px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2><span lang="en">Questions about an order or a partnership?</span><span lang="es">¿Dudas sobre un pedido o una alianza?</span></h2>
+      <p class="lead"><span lang="en">Customers, brands and distributors: write to us and we'll reply within one business day.</span><span lang="es">Clientes, marcas y distribuidores: escríbenos y te respondemos en un día hábil.</span></p>
+      <div class="cinfo">
+        <div><b>Email</b> <a href="mailto:info@bapdllc.com">info@bapdllc.com</a></div>
+        <div><b><span lang="en">Company</span><span lang="es">Empresa</span></b> <span>BA Properties Development LLC</span></div>
+      </div>
+    </div>
+    <form id="cform" novalidate>
+      <div class="two">
+        <label for="f-name"><span><span lang="en">Name</span><span lang="es">Nombre</span></span><input id="f-name" name="fullname" autocomplete="name"></label>
+        <label for="f-email"><span>Email</span><input id="f-email" name="mail" type="email" autocomplete="email"></label>
+      </div>
+      <label for="f-topic"><span><span lang="en">Topic</span><span lang="es">Tema</span></span>
+        <select id="f-topic" name="topic">
+          <option value="order" data-en="An order I placed" data-es="Un pedido que hice">An order I placed</option>
+          <option value="brand" data-en="Supplying a brand or products" data-es="Ofrecer una marca o productos">Supplying a brand or products</option>
+          <option value="wholesale" data-en="Buying wholesale" data-es="Comprar al mayoreo">Buying wholesale</option>
+          <option value="other" data-en="Something else" data-es="Otro tema">Something else</option>
+        </select>
+      </label>
+      <label for="f-msg"><span><span lang="en">Message</span><span lang="es">Mensaje</span></span><textarea id="f-msg" name="msg"></textarea></label>
+      <button class="btn" type="submit"><span lang="en">Send message</span><span lang="es">Enviar mensaje</span></button>
+      <p class="ok" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
+footer a{text-decoration:none}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> BA Properties Development LLC · bapdllc.com</span>
+    <span><span lang="en">Products sold and fulfilled through Amazon.</span><span lang="es">Productos vendidos y enviados a través de Amazon.</span></span>
+    <a href="#top"><span lang="en">Back to top ↑</span><span lang="es">Volver arriba ↑</span></a>
+  </div>
+</footer>
+
+<script>
+{
+  // Replace with your Amazon storefront link when ready
+  const STORE_URL = 'https://www.amazon.com/s?me=ATJVMCSQ7H0VG';
+  const root = document.documentElement;
+  const P = [
+    {c:'office', asin:'B00NJOW5XY', st:'soon', en:'Cambridge Stiff-Back Wirebound Notebook, Wide Rule, 8 1/2 x 11, Canary Paper, 70 Sheets', es:'Cuaderno Cambridge de pasta rígida con espiral, raya ancha, carta, hojas amarillas, 70 hojas', col:'#fdf6d6', ic:'notebook'},
+    {c:'pantry', asin:'B005WEM4WG', st:'out', en:"John Henry's Lil' Shag's All-Purpose Rub, BBQ Seasoning, 12.5 oz", es:"John Henry's Lil' Shag's, sazonador BBQ multiusos, 12.5 oz", col:'#f8e6dc', ic:'rub'},
+    {c:'care', asin:'B0C5SBQK3X', st:'out', en:'The Crème Shop Macaron Lip Balm, Juicy Pear, with Shea Butter and Vitamin E', es:'Bálsamo labial The Crème Shop Macaron, pera, con manteca de karité y vitamina E', col:'#eaf6e4', ic:'balmG'},
+    {c:'care', asin:'B08V53GTRV', st:'out', en:'The Crème Shop Macaron Lip Balm, White Chocolate, cruelty-free', es:'Bálsamo labial The Crème Shop Macaron, chocolate blanco, libre de crueldad', col:'#fdeef2', ic:'balmP'},
+    {c:'care', asin:'B07JHJ5G3S', st:'out', en:'The Crème Shop Handcrafted Lashes, Wispy Wink', es:'Pestañas hechas a mano The Crème Shop, Wispy Wink', col:'#f1ecfb', ic:'lash'}
+  ];
+  const sh = '<ellipse cx="60" cy="112" rx="40" ry="6" fill="#000" opacity=".12"/>';
+  const rings = Array.from({length:9}, (_, i) => '<path d="M30 ' + (24 + i * 9) + ' a6 4 0 1 1 0 6" fill="none" stroke="#5a6372" stroke-width="3"/>').join('');
+  const lines = Array.from({length:8}, (_, i) => '<path d="M42 ' + (34 + i * 9) + 'h50" stroke="#9cb7d9" stroke-width="1.6"/>').join('');
+  const macaron = (top, mid) => sh + '<ellipse cx="60" cy="84" rx="38" ry="16" fill="' + top + '"/><rect x="22" y="66" width="76" height="18" fill="' + top + '"/><rect x="22" y="62" width="76" height="8" rx="4" fill="' + mid + '"/><ellipse cx="60" cy="62" rx="38" ry="16" fill="' + top + '"/><ellipse cx="50" cy="56" rx="14" ry="5" fill="#fff" opacity=".55"/>';
+  const IC = {
+    notebook: sh + '<rect x="28" y="16" width="70" height="92" rx="4" fill="#f7e27a"/><rect x="28" y="16" width="70" height="92" rx="4" fill="none" stroke="#e0c552" stroke-width="2"/>' + lines + '<path d="M40 16v92" stroke="#e57373" stroke-width="2"/>' + rings + '<rect x="98" y="18" width="4" height="88" fill="#000" opacity=".08"/>',
+    rub: sh + '<rect x="32" y="36" width="56" height="74" rx="12" fill="#7a2e14"/><rect x="36" y="40" width="10" height="64" rx="5" fill="#fff" opacity=".18"/><rect x="28" y="18" width="64" height="22" rx="6" fill="#2a1a10"/><g fill="#5a4636">' + Array.from({length:6}, (_, i) => '<circle cx="' + (40 + i * 8) + '" cy="29" r="2"/>').join('') + '</g><rect x="38" y="58" width="44" height="36" rx="4" fill="#f3dcb0"/><path d="M44 70h32M44 78h24M44 86h28" stroke="#7a2e14" stroke-width="3" stroke-linecap="round"/>',
+    balmG: macaron('#b9e39a', '#fff4d6'),
+    balmP: macaron('#f7c6d4', '#fff4ea'),
+    lash: sh + '<rect x="16" y="30" width="88" height="72" rx="12" fill="#ffffff" stroke="#d8cdee" stroke-width="2"/><g fill="none" stroke="#2a1a10" stroke-width="2.2" stroke-linecap="round">' + Array.from({length:14}, (_, i) => { const x = 26 + i * 2.6; return '<path d="M' + x + ' 72 q' + (-4 + i * .3) + ' -16 ' + (-8 + i * .9) + ' -22"/>'; }).join('') + Array.from({length:14}, (_, i) => { const x = 66 + i * 2.6; return '<path d="M' + x + ' 72 q' + (2 + i * .3) + ' -16 ' + (4 + i * .9) + ' -22"/>'; }).join('') + '</g><path d="M22 74 q20 -8 38 0 M60 74 q20 -8 38 0" stroke="#2a1a10" stroke-width="3" fill="none"/>'
+  };
+  const grid = document.getElementById('pgrid');
+  const ST = {soon:['<span lang="en">Arriving soon</span><span lang="es">Llega pronto</span>','badge'], out:['<span lang="en">Restocking</span><span lang="es">Reabasteciendo</span>','badge b']};
+  const render = (f) => {
+    grid.innerHTML = P.filter(x => f === 'all' || x.c === f).map(x =>
+      '<article class="prod"><div class="img" style="background:' + x.col + '"><svg viewBox="0 0 120 120" aria-hidden="true">' + IC[x.ic] + '</svg></div>' +
+      '<span class="' + ST[x.st][1] + '">' + ST[x.st][0] + '</span>' +
+      '<h3><span lang="en">' + x.en + '</span><span lang="es">' + x.es + '</span></h3>' +
+      '<div class="row"><span class="asin">ASIN ' + x.asin + '</span><a href="https://www.amazon.com/dp/' + x.asin + '" rel="noopener"><span lang="en">View on Amazon →</span><span lang="es">Ver en Amazon →</span></a></div></article>'
+    ).join('');
+  };
+  render('all');
+  document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    render(b.dataset.f);
+  }));
+  document.querySelectorAll('#store-hero,.store-link').forEach(a => { a.href = STORE_URL; });
+  document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => {
+    const b = document.querySelector('.filters button[data-f="' + a.dataset.go + '"]'); if (b) b.click();
+  }));
+
+  const opts = document.querySelectorAll('#f-topic option');
+  const setLang = (l) => {
+    root.dataset.lang = l; root.lang = l;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
+    opts.forEach(o => { o.textContent = o.dataset[l]; });
+    try { localStorage.setItem('bapd-lang', l); } catch (e) {}
+  };
+  let start = 'en';
+  try { start = localStorage.getItem('bapd-lang') || ((navigator.language || '').startsWith('es') ? 'es' : 'en'); } catch (e) {}
+  setLang(start);
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const topicSel = document.getElementById('f-topic');
+  document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => { topicSel.value = a.dataset.topic; }));
+  const form = document.getElementById('cform');
+  const ok = document.getElementById('ok');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const es = root.dataset.lang === 'es';
+    const name = document.getElementById('f-name').value.trim();
+    const email = document.getElementById('f-email').value.trim();
+    if (!name || !/^\S+@\S+\.\S+$/.test(email)) {
+      ok.style.display = 'block';
+      ok.textContent = es ? 'Escribe tu nombre y un correo válido.' : 'Please add your name and a valid email.';
+      return;
+    }
+    const subject = encodeURIComponent('bapdllc.com: ' + topicSel.options[topicSel.selectedIndex].textContent);
+    const body = encodeURIComponent(document.getElementById('f-msg').value + '\n\n' + name + ' <' + email + '>');
+    ok.style.display = 'block';
+    ok.textContent = es ? 'Abriendo tu correo para enviar el mensaje a info@bapdllc.com.' : 'Opening your email app to send this to info@bapdllc.com.';
+    location.href = 'mailto:info@bapdllc.com?subject=' + subject + '&body=' + body;
+  });
+}
+</script>
+</body>
+</html>
